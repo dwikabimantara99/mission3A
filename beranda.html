@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda - videobelajar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Navigasi utama">
+        <a class="brand" href="beranda.html" aria-label="videobelajar beranda">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span class="brand-text">videobelajar</span>
+        </a>
+        <div class="nav-actions">
+          <a class="nav-link" href="#kelas">Kelas</a>
+          <a class="nav-link" href="#newsletter">Newsletter</a>
+          <a class="avatar" href="login.html" aria-label="Profil pengguna">VB</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero-section">
+        <div class="hero-overlay container">
+          <div class="hero-content">
+            <p class="eyebrow">Platform Video Belajar</p>
+            <h1>Revolusi Pembelajaran: Temukan Ilmu Baru Lewat Video Interaktif</h1>
+            <p>
+              Tingkatkan skill profesionalmu bersama mentor berpengalaman melalui kelas video yang ringkas,
+              praktis, dan bisa dipelajari kapan saja.
+            </p>
+            <a class="btn btn-primary hero-button" href="#kelas">Temukan Kelas</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="kelas">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Koleksi Unggulan</p>
+            <h2>Video Pembelajaran Pilihan</h2>
+          </div>
+          <p>Pilih kategori sesuai tujuan belajarmu, dari pemasaran digital sampai pengembangan bisnis.</p>
+        </div>
+
+        <div class="category-tabs" aria-label="Kategori kelas">
+          <button class="category-tab is-active" type="button" data-filter="all">Semua Kelas</button>
+          <button class="category-tab" type="button" data-filter="pemasaran">Pemasaran</button>
+          <button class="category-tab" type="button" data-filter="desain">Desain</button>
+          <button class="category-tab" type="button" data-filter="pengembangan">Pengembangan Diri</button>
+          <button class="category-tab" type="button" data-filter="bisnis">Bisnis</button>
+        </div>
+
+        <div class="course-grid">
+          <article class="course-card" data-category="pemasaran" role="button" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=80" alt="Tim berdiskusi strategi pemasaran digital" />
+            <div class="course-body">
+              <span class="course-tag">Pemasaran</span>
+              <h3>Strategi Digital Marketing untuk Pemula</h3>
+              <p>Bangun funnel, konten, dan iklan yang relevan untuk meningkatkan konversi bisnis.</p>
+              <div class="mentor">
+                <span class="mentor-avatar">AR</span>
+                <span>Andira Rahma - Marketing Lead</span>
+              </div>
+              <div class="course-meta">
+                <span>Rating 4.8/5</span>
+                <strong>Rp 300K</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="desain" role="button" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=80" alt="Desainer bekerja dengan papan ide dan laptop" />
+            <div class="course-body">
+              <span class="course-tag">Desain</span>
+              <h3>UI Design System dari Nol</h3>
+              <p>Pelajari prinsip layout, komponen, warna, dan dokumentasi desain produk digital.</p>
+              <div class="mentor">
+                <span class="mentor-avatar">DN</span>
+                <span>Dimas Naufal - Product Designer</span>
+              </div>
+              <div class="course-meta">
+                <span>Rating 4.9/5</span>
+                <strong>Rp 250K</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="pengembangan" role="button" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="Profesional belajar di ruang kerja modern" />
+            <div class="course-body">
+              <span class="course-tag">Pengembangan Diri</span>
+              <h3>Produktivitas dan Manajemen Waktu</h3>
+              <p>Susun prioritas, kurangi distraksi, dan bentuk rutinitas belajar yang konsisten.</p>
+              <div class="mentor">
+                <span class="mentor-avatar">MS</span>
+                <span>Maya Safitri - Career Coach</span>
+              </div>
+              <div class="course-meta">
+                <span>Rating 4.7/5</span>
+                <strong>Rp 180K</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="bisnis" role="button" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=80" alt="Pengusaha menganalisis perkembangan bisnis" />
+            <div class="course-body">
+              <span class="course-tag">Bisnis</span>
+              <h3>Validasi Ide Bisnis Lean</h3>
+              <p>Uji peluang pasar, wawancara pelanggan, dan rancang MVP sebelum investasi besar.</p>
+              <div class="mentor">
+                <span class="mentor-avatar">BP</span>
+                <span>Bagas Pratama - Startup Advisor</span>
+              </div>
+              <div class="course-meta">
+                <span>Rating 4.8/5</span>
+                <strong>Rp 320K</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="pemasaran" role="button" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Dashboard analitik pemasaran di laptop" />
+            <div class="course-body">
+              <span class="course-tag">Pemasaran</span>
+              <h3>Analitik Konten dan Campaign</h3>
+              <p>Baca metrik penting, temukan insight, dan optimalkan performa kampanye digital.</p>
+              <div class="mentor">
+                <span class="mentor-avatar">YL</span>
+                <span>Yudha Laksono - Growth Analyst</span>
+              </div>
+              <div class="course-meta">
+                <span>Rating 4.6/5</span>
+                <strong>Rp 220K</strong>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card" data-category="bisnis" role="button" tabindex="0">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=800&q=80" alt="Tim bisnis berkolaborasi dalam rapat" />
+            <div class="course-body">
+              <span class="course-tag">Bisnis</span>
+              <h3>Negosiasi untuk Profesional Muda</h3>
+              <p>Kuasai persiapan, komunikasi nilai, dan penyelesaian kesepakatan yang sehat.</p>
+              <div class="mentor">
+                <span class="mentor-avatar">KR</span>
+                <span>Kania Ratri - Business Consultant</span>
+              </div>
+              <div class="course-meta">
+                <span>Rating 4.9/5</span>
+                <strong>Rp 275K</strong>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="newsletter-section" id="newsletter">
+        <div class="newsletter container">
+          <div>
+            <p class="eyebrow">Newsletter</p>
+            <h2>Dapatkan update kelas dan promo terbaru</h2>
+            <p>Kirim emailmu untuk menerima rekomendasi kelas, materi belajar, dan penawaran spesial.</p>
+          </div>
+          <form class="newsletter-form">
+            <label class="sr-only" for="newsletter-email">Email newsletter</label>
+            <input id="newsletter-email" type="email" placeholder="Masukkan email" required />
+            <button class="btn btn-primary" type="submit">Subscribe</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="beranda.html" aria-label="videobelajar beranda">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span class="brand-text">videobelajar</span>
+          </a>
+          <p>PT Video Belajar Indonesia</p>
+          <p>Jl. Merdeka Belajar No. 10, Jakarta Selatan</p>
+          <p>hello@videobelajar.id</p>
+        </div>
+        <div>
+          <h3>Kategori</h3>
+          <a href="#kelas">Semua Kelas</a>
+          <a href="#kelas">Pemasaran</a>
+          <a href="#kelas">Desain</a>
+          <a href="#kelas">Pengembangan Diri</a>
+          <a href="#kelas">Bisnis</a>
+        </div>
+        <div>
+          <h3>Perusahaan</h3>
+          <a href="#">Tentang Kami</a>
+          <a href="#">Karier</a>
+          <a href="#">Pusat Bantuan</a>
+          <a href="#">Kebijakan Privasi</a>
+        </div>
+        <div>
+          <h3>Sosial Media</h3>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram" title="Instagram">
+              <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="" width="22" height="22" />
+            </a>
+            <a href="#" aria-label="X" title="X">
+              <img src="https://cdn.simpleicons.org/x/111111" alt="" width="22" height="22" />
+            </a>
+            <a href="#" aria-label="LinkedIn" title="LinkedIn">
+              <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="" width="22" height="22" />
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>(c) 2026 videobelajar. All rights reserved.</span>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

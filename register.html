@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register - videobelajar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-shell">
+      <a class="brand auth-brand" href="beranda.html" aria-label="videobelajar beranda">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">videobelajar</span>
+      </a>
+
+      <section class="auth-card" aria-labelledby="register-title">
+        <div class="auth-heading">
+          <p class="eyebrow">Mulai Belajar</p>
+          <h1 id="register-title">Buat akun baru</h1>
+          <p>Daftar sekali untuk mengikuti kelas pemasaran, desain, bisnis, dan pengembangan diri.</p>
+        </div>
+
+        <form class="form-stack" action="beranda.html">
+          <label class="field">
+            <span>Nama</span>
+            <input type="text" name="name" placeholder="Nama lengkap" required />
+          </label>
+
+          <label class="field">
+            <span>E-mail</span>
+            <input type="email" name="email" placeholder="nama@email.com" required />
+          </label>
+
+          <label class="field">
+            <span>Nomor HP</span>
+            <input type="tel" name="phone" placeholder="08xxxxxxxxxx" required />
+          </label>
+
+          <label class="field">
+            <span>Kata Sandi</span>
+            <input type="password" name="password" placeholder="Minimal 6 karakter" required minlength="6" />
+          </label>
+
+          <label class="field">
+            <span>Konfirmasi Kata Sandi</span>
+            <input type="password" name="confirm-password" placeholder="Ulangi kata sandi" required minlength="6" />
+          </label>
+
+          <a class="text-link align-right" href="#">Lupa password?</a>
+
+          <div class="button-stack">
+            <button class="btn btn-primary" type="submit">Daftar</button>
+            <a class="btn btn-soft" href="login.html">Masuk</a>
+            <button class="btn btn-google" type="button">
+              <span class="google-dot" aria-hidden="true">G</span>
+              Daftar dengan Google
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>

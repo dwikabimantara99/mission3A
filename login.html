@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - videobelajar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body class="auth-page">
+    <main class="auth-shell">
+      <a class="brand auth-brand" href="beranda.html" aria-label="videobelajar beranda">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-text">videobelajar</span>
+      </a>
+
+      <section class="auth-card" aria-labelledby="login-title">
+        <div class="auth-heading">
+          <p class="eyebrow">Selamat Datang</p>
+          <h1 id="login-title">Masuk ke akunmu</h1>
+          <p>Lanjutkan progres belajar dan akses kelas video favoritmu.</p>
+        </div>
+
+        <form class="form-stack" action="beranda.html">
+          <label class="field">
+            <span>Email</span>
+            <input type="email" name="email" placeholder="nama@email.com" required />
+          </label>
+
+          <label class="field">
+            <span>Password</span>
+            <input type="password" name="password" placeholder="Masukkan password" required minlength="6" />
+          </label>
+
+          <a class="text-link align-right" href="#">Lupa password?</a>
+
+          <div class="button-stack">
+            <button class="btn btn-primary" type="submit">Masuk</button>
+            <a class="btn btn-soft" href="register.html">Daftar</a>
+            <button class="btn btn-google" type="button">
+              <span class="google-dot" aria-hidden="true">G</span>
+              Masuk dengan Google
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
